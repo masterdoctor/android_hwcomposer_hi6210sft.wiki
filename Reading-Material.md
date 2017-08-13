@@ -5,3 +5,7 @@ Official Android Documentation - SurfaceFlinger and Hardware Composer: https://s
 
 # Implementation Tips
 https://source.android.com/devices/graphics/implement-hwc
+
+# Source Code
+https://android.googlesource.com/platform/hardware/libhardware/+/master/modules/hwcomposer/hwcomposer.cpp
+https://android.googlesource.com/platform/hardware/libhardware/+/brillo-m10-release/modules/hwcomposer/hwcomposer.cpp
